@@ -1,0 +1,1 @@
+微信聊天记录导出（WeChatExport）：纯本地导出 Android 微信聊天记录（HTML/TXT/JSON），支持按联系人与日期筛选、语音转文字与可选图片解码，无需提取密钥；基于 libxposed API 102，实测微信 8.0.81。
